@@ -1,8 +1,14 @@
 {
   "latest_version": "1.0.5",
   "filename": "legal_app_1.0.5.exe",
-  "sha256": "FILL_IN",
-  "rollback_from": [None],
-  "rollback_to": None,
-  "rollback_sha256": None,
+  "sha256": "34931ed1d4861cbed671d855a53eb274fa34255eef599cbd4f2aa30bb6d3e3a3",
+  "rollback_from": [null],
+  "rollback_to": null,
+  "rollback_sha256": null
 }
+
+
+
+
+
+
